@@ -1,6 +1,6 @@
 # Artur Sucila — Mobile-First Systems & Executive Portfolio
 
-Live site: **[artur-su.github.io/Artur_Sucila-personal_website](https://artur-su.github.io/Artur_Sucila-personal_website/)**
+Live site: **[artur-su.github.io](https://artur-su.github.io)**
 
 Mobile-first executive HUD and systems architecture portfolio for **Artur Sucila** — Systems Architect, Strategist, and Multi-Venture Operator based in Norway.
 
